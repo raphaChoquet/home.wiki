@@ -12,7 +12,7 @@ https://www.php.net/
 https://symfony.com/blog/  
 https://opencollective.com/phpfoundation
 
-### Personnalité 
+### Personnalité
 
 https://twitter.com/fabpot  
 https://twitter.com/nicolasgrekas  
